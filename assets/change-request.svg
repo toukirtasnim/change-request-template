@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Change request template: proposed, approved, implemented and rejected changes with approvers and baseline impact">
+  <rect width="960" height="420" rx="18" fill="#F7F5F0"/>
+  <text x="48" y="64" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#2E3A45">Change request template</text>
+  <text x="48" y="98" font-family="Verdana, sans-serif" font-size="17" fill="#5C6B7A">Scope, cost and schedule impact — approved by a named person, or it does not move the baseline.</text>
+  <g font-family="Verdana, sans-serif" font-size="16">
+    <rect x="48" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+    <text x="68" y="180" font-weight="bold" fill="#2E3A45">CR-006</text>
+    <text x="68" y="210" fill="#5C6B7A">Proposed</text>
+    <text x="68" y="240" fill="#5C6B7A">+7 days · +12,000</text>
+    <text x="68" y="266" fill="#D9A441">Waiting for a decision</text>
+    <rect x="288" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#5FA8A0" stroke-width="3"/>
+    <text x="308" y="180" font-weight="bold" fill="#2E3A45">CR-002</text>
+    <text x="308" y="210" fill="#5C6B7A">Approved</text>
+    <text x="308" y="240" fill="#5C6B7A">Approver named</text>
+    <text x="308" y="266" fill="#5FA8A0">In the baseline</text>
+    <rect x="528" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#7A9BB5" stroke-width="3"/>
+    <text x="548" y="180" font-weight="bold" fill="#2E3A45">CR-001</text>
+    <text x="548" y="210" fill="#5C6B7A">Implemented</text>
+    <text x="548" y="240" fill="#5C6B7A">+10 days · +18,000</text>
+    <text x="548" y="266" fill="#7A9BB5">Baseline updated</text>
+    <rect x="768" y="140" width="144" height="150" rx="12" fill="#FFFFFF" stroke="#B5BEC7" stroke-width="3"/>
+    <text x="788" y="180" font-weight="bold" fill="#2E3A45">CR-004</text>
+    <text x="788" y="210" fill="#5C6B7A">Rejected</text>
+    <text x="788" y="240" fill="#5C6B7A">Kept on record</text>
+    <text x="788" y="266" fill="#5C6B7A">Baseline untouched</text>
+  </g>
+  <text x="48" y="352" font-family="Verdana, sans-serif" font-size="17" fill="#2E3A45">Approved + implemented baseline: +10 days, +32,700 cost. One command checks it.</text>
+  <text x="48" y="384" font-family="monospace" font-size="16" fill="#5FA8A0">python3 change_request_check.py change-request.csv</text>
+</svg>

@@ -1,0 +1,4 @@
+__pycache__/
+QA/
+SPEC.md
+*.pyc
